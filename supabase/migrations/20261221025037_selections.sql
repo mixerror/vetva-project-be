@@ -32,12 +32,12 @@ create policy "admin insert selections" on selections
   for insert to authenticated
   with check (is_admin());
 
-create policy "admin update" on selections
+create policy "admin update selections" on selections
   for update to authenticated
   using (is_admin())
   with check (is_admin());
  
-create policy "admin delete" on selections
+create policy "admin delete selections" on selections
   for delete to authenticated
   using (is_admin());
 
