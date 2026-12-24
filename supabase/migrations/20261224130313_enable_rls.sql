@@ -1,0 +1,17 @@
+alter table teams enable row level security;
+alter table payments            enable row level security;
+alter table members              enable row level security;
+alter table settings                         enable row level security;
+alter table user_roles           enable row level security;
+alter table submissions          enable row level security;
+alter table sponsor_tiers        enable row level security;
+alter table mentor_appointments  enable row level security;
+alter table sponsors             enable row level security;
+alter table selections           enable row level security;
+alter table score_criteria       enable row level security;
+alter table scores               enable row level security;
+alter table email_log            enable row level security;
+alter table winners              enable row level security;
+alter table pitch_slots          enable row level security;
+alter table activity_log         enable row level security;
+alter table submission_reviews   enable row level security;
